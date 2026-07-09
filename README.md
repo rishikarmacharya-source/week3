@@ -1,4 +1,5 @@
 This is from main
 second commit
-nothing much
-playing badminton
+new branch for git
+learned new things
+merging
